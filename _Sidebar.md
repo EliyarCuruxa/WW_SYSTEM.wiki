@@ -4,4 +4,4 @@
 * [КОМАНДЫ](https://github.com/zheka-100500/WW_SYSTEM/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B)
 ## API
 * [КОНФИГИ ПЛАГИНА](https://github.com/zheka-100500/WW_SYSTEM/wiki/Конфиг-плагина)
-- [ПЕРЕМЕННЫЕ](https://github.com/zheka-100500/WW_SYSTEM/wiki/Переменные)
+* [ПЕРЕМЕННЫЕ](https://github.com/zheka-100500/WW_SYSTEM/wiki/Переменные)
