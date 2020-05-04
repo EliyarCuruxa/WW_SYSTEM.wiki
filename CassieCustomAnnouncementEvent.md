@@ -2,7 +2,7 @@
 Вызывается когда происходит попытка создать кастомное CASSIE
 
 # Handler
-IEventHandlerAdminQuery
+IEventHandlerCassieCustomAnnouncement
 
 # Входы/Выходы
 string Words { get; set; }
