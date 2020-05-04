@@ -7,7 +7,7 @@
 * [КОНФИГИ ПЛАГИНА](https://github.com/zheka-100500/WW_SYSTEM/wiki/Конфиг-плагина)
 * [ПЕРЕМЕННЫЕ](https://github.com/zheka-100500/WW_SYSTEM/wiki/Переменные)
 * [СПИСОК ЭВЕНТОВ](https://github.com/zheka-100500/WW_SYSTEM/wiki/Список-эвентов)
-    * [AdminQueryEvent](https://github.com/)
+    * [AdminQueryEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/AdminQueryEvent)
     * [BanEvent](https://github.com/)
     * [CassieCustomAnnouncementEvent](https://github.com/)
     * [CassieTeamAnnouncementEvent](https://github.com/)
