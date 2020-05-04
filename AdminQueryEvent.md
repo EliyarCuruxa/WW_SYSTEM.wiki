@@ -1,10 +1,10 @@
-* Описание
+# Описание
 Вызывается когда кто то пишет команду в RA.
 
-* Handler
+# Handler
 IEventHandlerAdminQuery
 
-* Входы/Выходы
+# Входы/Выходы
 Player Admin { get; }
 Админ
 
@@ -23,7 +23,7 @@ bool handled { get; set; }
 bool successful { get; set; }
 Был ли запрос успешным?
 
-* Пример
+# Пример
 ```css
 public void OnAdminQuery(AdminQueryEvent ev)
         {
