@@ -14,7 +14,7 @@
     * [CheckRoundEndEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/CheckRoundEndEvent)
     * [FixedUpdateEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/FixedUpdateEvent)
     * [LCZDecontaminateEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/LCZDecontaminateEvent)
-    * [PersonalBroadcastEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
+    * [PersonalBroadcastEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/PersonalBroadcastEvent)
     * [Player079AddExpEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
     * [Player079CameraTeleportEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
     * [Player079DoorEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
