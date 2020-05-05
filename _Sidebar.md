@@ -16,7 +16,7 @@
     * [LCZDecontaminateEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/LCZDecontaminateEvent)
     * [PersonalBroadcastEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/PersonalBroadcastEvent)
     * [Player079AddExpEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/Player079AddExpEvent)
-    * [Player079CameraTeleportEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
+    * [Player079CameraTeleportEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/Player079CameraTeleportEvent)
     * [Player079DoorEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
     * [Player079ElevatorEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
     * [Player079ElevatorTeleportEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
