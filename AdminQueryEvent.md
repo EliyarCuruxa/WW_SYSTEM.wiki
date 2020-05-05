@@ -42,7 +42,7 @@ public void OnAdminQuery(AdminQueryEvent ev)
                 });
                 try
                 {
-                    if (array.Length > 0)
+                    if (array.Length > 1)
                     {
 
 
