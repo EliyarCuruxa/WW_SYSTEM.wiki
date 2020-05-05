@@ -57,6 +57,11 @@ public void OnAdminQuery(AdminQueryEvent ev)
                             ev.Successful = true;
                             ev.Handled = true;
                             return;
+                        }else
+                        {
+                            ev.Output = "MYCMD#USER NOT FOUND!";
+                            ev.Successful = false;
+                            ev.Handled = true;
                         }
 
 
