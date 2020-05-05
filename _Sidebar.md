@@ -20,7 +20,7 @@
     * [Player079DoorEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/Player079DoorEvent)
     * [Player079ElevatorEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/Player079ElevatorEvent)
     * [Player079ElevatorTeleportEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/Player079ElevatorTeleportEvent)
-    * [Player079LevelUpEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
+    * [Player079LevelUpEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/Player079LevelUpEvent)
     * [Player079LockdownEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
     * [Player079LockEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
     * [Player079StartSpeakerEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
