@@ -45,7 +45,12 @@ public void OnAdminQuery(AdminQueryEvent ev)
                     if (array.Length > 1)
                     {
 
-
+                        if(string.IsNullOrEmpty(array[1]){
+			ev.Output = "MYCMD#use: MYCMD id";
+                        ev.Successful = false;
+                        ev.Handled = true;
+                            return;
+			}
                         int id = int.Parse(array[1]);
 
                         Player pl = Server.Round.FindPlayerWithId(id);
