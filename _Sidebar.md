@@ -11,7 +11,7 @@
     * [BanEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/BanEvent)
     * [CassieCustomAnnouncementEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/CassieCustomAnnouncementEvent)
     * [CassieTeamAnnouncementEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/CassieTeamAnnouncementEvent)
-    * [CheckRoundEndEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
+    * [CheckRoundEndEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/CheckRoundEndEvent)
     * [FixedUpdateEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/FixedUpdateEvent)
     * [LCZDecontaminateEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
     * [PersonalBroadcastEvent](https://github.com/zheka-100500/WW_SYSTEM/wiki/НЕ-ГОТОВО)
